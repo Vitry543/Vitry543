@@ -23,4 +23,5 @@
   <img src="https://www.gitskins.com/api/section/metro-log?username=vitry543&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<a href="https://github.com/vitry543">GitHub</a> · <a href="https://www.linkedin.com/in/manikanta-subbarao-bairathi">Website</a>
+<a href="https://github.com/vitry543">GitHub</a> · <a href="https://www.linkedin.com/in/manikanta-subbarao-bairathi">Linkedln</a>
+<a href="https://www.hackerrank.com/profile/mb6363855034">Hacker Rank</a>
