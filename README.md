@@ -24,5 +24,3 @@
 </picture>
 
 <a href="https://github.com/vitry543">GitHub</a> · <a href="https://www.linkedin.com/in/manikanta-subbarao-bairathi">Website</a>
-
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vitry543">GitSkins</a></sub>
